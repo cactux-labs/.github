@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="t">
+  <title id="t">Cactux Labs</title>
+  <defs>
+    <clipPath id="scene">
+      <circle cx="64" cy="64" r="60"/>
+    </clipPath>
+    <clipPath id="ground">
+      <path d="M0 96 Q34 82 70 94 T128 90 V128 H0 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Sun -->
+  <circle cx="64" cy="58" r="44" fill="#FFC867"/>
+  <circle cx="64" cy="58" r="44" fill="none" stroke="#F59E4C" stroke-width="3"/>
+
+  <!-- Cactus: thick strokes underneath, fills on top, so the arms merge into one silhouette -->
+  <g fill="#1F3B2C" stroke="#1F3B2C" stroke-width="8" stroke-linejoin="round">
+    <rect x="53" y="24" width="22" height="84" rx="11"/>
+    <rect x="35" y="62" width="20" height="11" rx="5.5"/>
+    <rect x="35" y="44" width="11" height="29" rx="5.5"/>
+    <rect x="73" y="54" width="19" height="11" rx="5.5"/>
+    <rect x="81" y="34" width="11" height="31" rx="5.5"/>
+  </g>
+  <g fill="#5DBB72">
+    <rect x="53" y="24" width="22" height="84" rx="11"/>
+    <rect x="35" y="62" width="20" height="11" rx="5.5"/>
+    <rect x="35" y="44" width="11" height="29" rx="5.5"/>
+    <rect x="73" y="54" width="19" height="11" rx="5.5"/>
+    <rect x="81" y="34" width="11" height="31" rx="5.5"/>
+  </g>
+  <rect x="57" y="31" width="4.5" height="22" rx="2.25" fill="#8FD89C"/>
+  <path d="M68 34 V96 M40.5 50 V64 M86.5 40 V56" stroke="#3E9455" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Flower -->
+  <g fill="#FF7FA0" stroke="#1F3B2C" stroke-width="2.4">
+    <circle cx="64" cy="14" r="5"/>
+    <circle cx="57" cy="18.5" r="5"/>
+    <circle cx="71" cy="18.5" r="5"/>
+  </g>
+  <circle cx="64" cy="19" r="3.4" fill="#FFD25E" stroke="#1F3B2C" stroke-width="2.2"/>
+
+  <!-- Dunes, clipped to a circle so the ground ends in a soft bowl -->
+  <g clip-path="url(#scene)">
+    <path d="M0 96 Q34 82 70 94 T128 90 V128 H0 Z" fill="#EDB86F"/>
+    <path d="M0 96 Q34 82 70 94 T128 90" fill="none" stroke="#1F3B2C" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 108 Q50 94 128 106 V128 H0 Z" fill="#F4CF94"/>
+    <path d="M0 108 Q50 94 128 106" fill="none" stroke="#1F3B2C" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Outline along the bottom of the bowl, only where there is sand -->
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#1F3B2C" stroke-width="5" clip-path="url(#ground)"/>
+</svg>
